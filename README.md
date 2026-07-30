@@ -1,4 +1,4 @@
-# Hi, I'm Vibhu Prashar
+# Hi, I'm Vibhu Prashar 👋
 
 Software engineer focused on **Kubernetes**, **Go**, and cloud-native observability.
 
